@@ -9,7 +9,7 @@ I am a software engineer focused on building robust frontend architectures and s
 I treat code as a tool to solve business problems, advocating for CI/CD pipelines, automated testing, and clean repository structures.
 
 ### 🎓 Background & Mentorship
-* **Frontend Web Development Tutor** (Synergy University). Guiding students through modern web technologies. Explaining complex frontend concepts daily reinforces my foundational knowledge and hones my technical communication skills.
+* **Frontend Development Mentor**. Guiding students through modern web technologies. Explaining complex frontend concepts daily reinforces my foundational knowledge and hones my technical communication skills.
 * **M.A. in Customer Experience Management & Service Innovation** (RUDN University). My academic background in CX gives me a strong product mindset. I build frontend architectures with a deep understanding of usability, accessibility (A11y), and end-user satisfaction.
 
 ### 🚀 What I'm currently working on
